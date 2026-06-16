@@ -19,7 +19,10 @@
 
 ## 🎥 Demo Video
 
-https://github.com/Mr-SHAAD/Database-Schema-Visualizer/blob/main/video.mp4
+
+
+https://github.com/user-attachments/assets/f4e856c7-a506-44ac-a9b2-ab547d71c86a
+
 
 ---
 
@@ -208,15 +211,11 @@ Database-Schema-Visualizer/
 
 **Mohammad Shaad**  
 BCA — Jamia Hamdard, New Delhi  
-🔗 [GitHub](https://github.com/Mr-SHAAD) | 💼 [LinkedIn](https://linkedin.com/in/your-linkedin-here)
+🔗 [GitHub](https://github.com/Mr-SHAAD) | 💼 [LinkedIn](https://www.linkedin.com/in/mohammadshaad/)
 
----
+https://github.com/user-attachments/assets/63bcc7a5-7ab6-4f9d-ae22-b7efabcfe861
 
-## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
-
----
 
 <div align="center">
 
