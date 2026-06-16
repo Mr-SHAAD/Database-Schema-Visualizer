@@ -213,7 +213,6 @@ Database-Schema-Visualizer/
 BCA — Jamia Hamdard, New Delhi  
 🔗 [GitHub](https://github.com/Mr-SHAAD) | 💼 [LinkedIn](https://www.linkedin.com/in/mohammadshaad/)
 
-https://github.com/user-attachments/assets/63bcc7a5-7ab6-4f9d-ae22-b7efabcfe861
 
 
 
